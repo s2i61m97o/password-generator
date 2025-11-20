@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="assets/styles/styles.css" />
+
+    <title>Frontend Mentor | Password generator app</title>
+
+    <script defer src="index.js"></script>
+  </head>
+  <body>
+    <main class="password-gen">
+      <h1>Password Generator</h1>
+
+      <section class="output">
+        <h2 class="psswrd-out">P4$5W0rD!</h2>
+        <img src="assets/images/icon-copy.svg" alt="copy password icon" class="copy-icon" />
+      </section>
+
+      <section class="input">
+        <div class="slide-container">
+          <div class="slider-txt">
+            <label class="slider-label" for="slider">Character Length</label>
+            <h3 class="slider-value">0</h3>
+          </div>
+          <input
+            type="range"
+            min="8"
+            max="20"
+            value="12"
+            class="slider"
+            id="slider"
+          />
+        </div>
+
+        <div class="checkbox-list">
+          <div class="checkbox-container">
+            <div class="checkbox" name="up-case"></div>
+            <label for="up-case">Include Uppercase Letters</label>
+          </div>
+
+          <div class="checkbox-container">
+            <div class="checkbox" name="low-case"></div>
+            <label for="low-case">Include Lowercase Letters</label>
+          </div>
+
+          <div class="checkbox-container">
+            <div class="checkbox" name="inc-numbers"></div>
+            <label for="inc-numbers">Include Numbers</label>
+          </div>
+
+          <div class="checkbox-container">
+            <div class="checkbox" name="inc-symbols"></div>
+            <label for="inc-symbols">Include Symbols</label>
+          </div>
+        </div>
+        <div class="strength-indicator">
+          <h3>STRENGTH</h3>
+          <div class="strength-bar">
+            <div class="bar bar-1"></div>
+            <div class="bar bar-2"></div>
+            <div class="bar bar-3"></div>
+            <div class="bar bar-4"></div>
+          </div>
+        </div>
+        <button class="generate">
+          GENERATE
+          <svg class="arrow" xmlns="http://www.w3.org/2000/svg" width="12" height="12"><path fill="#24232C" d="m5.106 12 6-6-6-6-1.265 1.265 3.841 3.84H.001v1.79h7.681l-3.841 3.84z"/></svg>
+        </button>
+      </section>
+    </main>
+
+  </body>
+</html>

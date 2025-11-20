@@ -1,0 +1,240 @@
+@use "base" as b;
+@use "mixins" as mx;
+
+body {
+  background-color: b.$grey950;
+  margin: 0;
+  max-width: 100vw;
+}
+
+.password-gen {
+  width: 80%;
+  margin: b.$spacing-300 auto;
+
+  h1 {
+    @include mx.txt-prst-4;
+    color: b.$grey600;
+    text-align: center;
+  }
+}
+
+.output,
+.input {
+  max-width: 100%;
+  background-color: b.$grey800;
+  padding: b.$spacing-200;
+}
+
+.output {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: b.$spacing-200 0;
+
+  .psswrd-out {
+    color: b.$grey700;
+    @include mx.txt-prst-2;
+    margin: 0;
+  }
+
+  .copy-icon {
+    width: b.$spacing-300;
+    height: b.$spacing-300;
+  }
+}
+
+.slide-container {
+  width: 100%;
+}
+
+.slider-txt {
+  width: 100%;
+  height: b.$spacing-300;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .slider-label {
+    @include mx.txt-prst-4;
+    color: b.$grey200;
+  }
+
+  .slider-value {
+    @include mx.txt-prst-2;
+    color: b.$green200;
+    margin: 0;
+  }
+}
+
+.slider {
+  margin: b.$spacing-100 0;
+  -webkit-appearance: none;
+  width: 100%;
+  height: 15px;
+  background: b.$grey850;
+  outline: none;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: b.$grey200;
+  cursor: pointer;
+}
+
+.slider:active::-webkit-slider-thumb,
+.slider::-webkit-slider-thumb:hover {
+  background: b.$grey850;
+  border: solid 2px b.$green200;
+}
+
+.slider::-moz-range-thumb {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: b.$green200;
+  cursor: pointer;
+}
+
+.slider:active::-moz-range-thumb,
+.slider::-moz-range-thumb:hover {
+  background: b.$grey850;
+  border: solid 2px b.$green200;
+}
+
+.checkbox-list {
+  margin: b.$spacing-400 0;
+  display: flex;
+  flex-direction: column;
+  gap: b.$spacing-200;
+
+  .checkbox-container {
+    display: flex;
+    align-items: center;
+  }
+
+  .checkbox {
+    width: 1.25rem;
+    height: 1.25rem;
+    border: b.$grey200 2px solid;
+    background-color: b.$grey800;
+    margin: 0;
+  }
+
+  label {
+    color: b.$grey200;
+    @include mx.txt-prst-4;
+    margin-left: b.$spacing-200;
+  }
+}
+
+.strength-indicator {
+  max-width: 100%;
+  background-color: b.$grey850;
+  padding: b.$spacing-200;
+  display: flex;
+  justify-content: space-between;
+
+  h3 {
+    @include mx.txt-prst-4;
+    color: b.$grey600;
+  }
+
+  .strength-bar {
+    width: fit-content;
+    display: flex;
+    gap: b.$spacing-100;
+    align-items: center;
+
+    .bar {
+      height: 2rem;
+      width: 0.625rem;
+      border: solid 2px b.$grey200;
+    }
+  }
+}
+
+.generate {
+  width: 100%;
+  background-color: b.$green200;
+  color: b.$grey800;
+  padding: b.$spacing-200;
+  margin-top: b.$spacing-200;
+  @include mx.txt-prst-4;
+}
+
+@media (min-width: 40rem) {
+  .password-gen {
+    max-width: 60%;
+  }
+
+  .output,
+  .input {
+    padding: b.$spacing-300 b.$spacing-400;
+  }
+
+  .output {
+    margin-top: b.$spacing-300;
+
+    .psswrd-out {
+      @include mx.txt-prst-1;
+    }
+  }
+
+  .slider {
+    margin: b.$spacing-200 0;
+  }
+
+  .slider-txt {
+    .slider-label {
+      @include mx.txt-prst-3;
+    }
+    .slider-value {
+      @include mx.txt-prst-1;
+    }
+  }
+
+  .checkbox-list {
+    .checkbox-container {
+      .checkbox:hover {
+        cursor: pointer;
+      }
+
+      label {
+        @include mx.txt-prst-3;
+      }
+    }
+  }
+
+  .strength-indicator {
+    h3 {
+      @include mx.txt-prst-3;
+    }
+  }
+
+  .generate {
+    @include mx.txt-prst-3;
+  }
+
+  .generate:hover {
+    background-color: b.$grey800;
+    color: b.$green200;
+    border-color: b.$green200;
+    cursor: pointer;
+    
+    .arrow{
+      stroke: b.$green200;
+      stroke-width: 1.75;
+      
+    }
+  }
+}
+
+@media (min-width: 60rem) {
+  .password-gen {
+    max-width: 50%;
+  }
+}

@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,700;1,700&display=swap");
+
+@mixin font-stack {
+  font-family: "JetBrains Mono", monospace;
+  font-weight: 700;
+}
+
+@mixin txt-prst-1 {
+  @include font-stack;
+  font-size: 2rem;
+  line-height: 2.5rem;
+}
+
+@mixin txt-prst-2 {
+    @include font-stack;
+    font-size: 1.5rem;
+    line-height: 2rem;
+}
+
+@mixin txt-prst-3 {
+    @include font-stack;
+    font-size: 1.125rem;
+    line-height: 1.5rem;
+}
+
+@mixin txt-prst-4 {
+    @include font-stack;
+    font-size: 1rem;
+    line-height: 1.25rem;
+}
