@@ -35,11 +35,27 @@ body {
     color: b.$grey700;
     @include mx.txt-prst-2;
     margin: 0;
+    overflow-y: scroll;
+  }
+
+  .copy{
+    width: fit-content;
+    display: flex;
+    align-items: center;
+  }
+  .copied {
+    display: none;
+    @include mx.txt-prst-4;
+    color: b.$green200;
+    margin-left: b.$spacing-100;
+    vertical-align: middle;
   }
 
   .copy-icon {
     width: b.$spacing-300;
     height: b.$spacing-300;
+    vertical-align: middle;
+    margin-left: b.$spacing-200;
   }
 }
 
@@ -68,6 +84,7 @@ body {
 
 .slider {
   margin: b.$spacing-100 0;
+  appearance: none;
   -webkit-appearance: none;
   width: 100%;
   height: 15px;
@@ -124,6 +141,14 @@ body {
     margin: 0;
   }
 
+  .checked {
+    background-image: url("../images/icon-check.svg");
+    background-color: b.$green200;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-color: b.$green200;
+  }
+
   label {
     color: b.$grey200;
     @include mx.txt-prst-4;
@@ -149,10 +174,34 @@ body {
     gap: b.$spacing-100;
     align-items: center;
 
+    .strength-txt {
+      @include mx.txt-prst-3;
+      color: b.$grey200;
+    }
+
     .bar {
       height: 2rem;
       width: 0.625rem;
       border: solid 2px b.$grey200;
+    }
+    .too-weak {
+      border-color: b.$red500;
+      background-color: b.$red500;
+    }
+
+    .weak {
+      border-color: b.$orange400;
+      background-color: b.$orange400;
+    }
+
+    .medium {
+      border-color: b.$yellow300;
+      background-color: b.$yellow300;
+    }
+
+    .strong {
+      border-color: b.$green200;
+      background-color: b.$green200;
     }
   }
 }
@@ -182,6 +231,10 @@ body {
     .psswrd-out {
       @include mx.txt-prst-1;
     }
+  }
+
+  .copied {
+    @include mx.txt-prst-3;
   }
 
   .slider {
@@ -224,11 +277,10 @@ body {
     color: b.$green200;
     border-color: b.$green200;
     cursor: pointer;
-    
-    .arrow{
+
+    .arrow {
       stroke: b.$green200;
       stroke-width: 1.75;
-      
     }
   }
 }

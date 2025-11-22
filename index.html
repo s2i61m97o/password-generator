@@ -22,7 +22,14 @@
 
       <section class="output">
         <h2 class="psswrd-out">P4$5W0rD!</h2>
-        <img src="assets/images/icon-copy.svg" alt="copy password icon" class="copy-icon" />
+        <div class="copy">
+          <span class="copied">COPIED</span>
+          <img
+            src="assets/images/icon-copy.svg"
+            alt="copy password icon"
+            class="copy-icon"
+          />
+        </div>
       </section>
 
       <section class="input">
@@ -43,28 +50,29 @@
 
         <div class="checkbox-list">
           <div class="checkbox-container">
-            <div class="checkbox" name="up-case"></div>
-            <label for="up-case">Include Uppercase Letters</label>
+            <div class="checkbox" name="uppercase"></div>
+            <label for="uppercase">Include Uppercase Letters</label>
           </div>
 
           <div class="checkbox-container">
-            <div class="checkbox" name="low-case"></div>
-            <label for="low-case">Include Lowercase Letters</label>
+            <div class="checkbox" name="lowercase"></div>
+            <label for="lowercase">Include Lowercase Letters</label>
           </div>
 
           <div class="checkbox-container">
-            <div class="checkbox" name="inc-numbers"></div>
-            <label for="inc-numbers">Include Numbers</label>
+            <div class="checkbox" name="numbers"></div>
+            <label for="numbers">Include Numbers</label>
           </div>
 
           <div class="checkbox-container">
-            <div class="checkbox" name="inc-symbols"></div>
-            <label for="inc-symbols">Include Symbols</label>
+            <div class="checkbox" name="symbols"></div>
+            <label for="symbols">Include Symbols</label>
           </div>
         </div>
         <div class="strength-indicator">
           <h3>STRENGTH</h3>
           <div class="strength-bar">
+            <span class="strength-txt"></span>
             <div class="bar bar-1"></div>
             <div class="bar bar-2"></div>
             <div class="bar bar-3"></div>
@@ -73,10 +81,19 @@
         </div>
         <button class="generate">
           GENERATE
-          <svg class="arrow" xmlns="http://www.w3.org/2000/svg" width="12" height="12"><path fill="#24232C" d="m5.106 12 6-6-6-6-1.265 1.265 3.841 3.84H.001v1.79h7.681l-3.841 3.84z"/></svg>
+          <svg
+            class="arrow"
+            xmlns="http://www.w3.org/2000/svg"
+            width="12"
+            height="12"
+          >
+            <path
+              fill="#24232C"
+              d="m5.106 12 6-6-6-6-1.265 1.265 3.841 3.84H.001v1.79h7.681l-3.841 3.84z"
+            />
+          </svg>
         </button>
       </section>
     </main>
-
   </body>
 </html>
